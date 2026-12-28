@@ -1,0 +1,5 @@
+---
+globs: legacy/**/*.ts
+alwaysApply: false
+---
+Check the retired TypeScript conventions before making a change.

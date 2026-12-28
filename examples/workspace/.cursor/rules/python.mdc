@@ -1,0 +1,6 @@
+---
+description: Python module conventions
+globs: src/**/*.py
+alwaysApply: false
+---
+Prefer clear names and test edge cases.

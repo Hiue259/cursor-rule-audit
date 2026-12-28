@@ -1,0 +1,4 @@
+---
+alwaysApply: true
+---
+Commit deterministic tests with each change.
